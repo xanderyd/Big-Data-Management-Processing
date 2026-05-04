@@ -1,0 +1,7 @@
+app_name: TitanicETLPipeline
+source_url: https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
+raw_path: data/raw/titanic.csv
+silver_path: data/silver/titanic
+gold_path: data/gold/titanic_passenger_summary
+shuffle_partitions: 4
+write_mode: overwrite
